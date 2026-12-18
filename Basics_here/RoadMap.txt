@@ -1,0 +1,124 @@
+Python complete roadmap
+
+Level 1 – Python Basics
+
+Introduction to Python
+Python installation and VS Code setup
+Variables and constants
+Keywords and identifiers
+Comments and indentation
+Data types
+Built-in functions
+Type casting
+Operators
+Input and output
+    
+Level 2 – Python Data Types in Depth
+
+Numbers – int, float, complex
+Strings – str and string methods
+Boolean – bool
+Lists – methods and operations
+Tuples – methods and operations
+Sets – methods and operations
+Dictionaries – methods and operations
+Mutable vs immutable
+Indexing and slicing
+Type conversion
+    
+Level 3 – Control Flow
+
+if statement
+if-else
+if-elif-else
+Nested conditions
+for loop
+while loop
+break, continue, pass
+Nested loops
+    
+Level 4 – Functions
+
+Function definition
+Function calling
+Parameters and arguments
+Return statement
+Default arguments
+Keyword arguments
+*args and **kwargs
+Lambda functions
+Recursion
+Scope – local and global
+    
+Level 5 – Intermediate Python
+
+List comprehension
+Dictionary comprehension
+Set comprehension
+map()
+filter()
+reduce()
+enumerate()
+zip()
+sorted() and sort()
+Iterables and iterators
+    
+Level 6 – Exception and File Handling
+
+Errors and exceptions
+try and except
+else and finally
+raise
+Custom exceptions
+File opening and closing
+Read, write and append
+Working with CSV and JSON
+  
+Level 7 – Object-Oriented Programming
+
+Classes and objects
+Constructors – __init__
+Instance and class variables
+Instance, class and static methods
+Inheritance
+Polymorphism
+Encapsulation
+Abstraction
+Method overriding
+Magic / dunder methods
+    
+Level 8 – Advanced Python
+
+Decorators
+Generators and yield
+Closures
+Context managers
+Advanced iterators
+Regular expressions
+Shallow and deep copy
+Multithreading
+Multiprocessing
+Asynchronous programming
+  
+Level 9 – Python Development Environment
+
+Modules and packages
+Import statements
+pip
+Virtual environments
+requirements.txt
+Debugging
+Logging
+Unit testing – unittest and pytest
+Git and GitHub with Python
+  
+Level 10 – Practical Python Projects
+
+Calculator
+Student management system
+Banking application
+Employee management system
+File processing application
+Inventory management system
+REST API fundamentals using Python
+Database-connected Python application

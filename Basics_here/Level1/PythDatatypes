@@ -1,0 +1,129 @@
+Numeric Data Types
+Python has three main numeric data types:
+Datatype	Meaning	    Example
+int	        Integer	    100, -25, 0
+float	    Decimal	    10.5, 99.99
+complex	    Complex     number	3+5j
+
+1. Integer (int)
+Concept
+An integer is a whole number without a decimal point.
+
+Examples:
+age = 24salary = 25000temperature = -5quantity = 0
+
+Checking the data type
+age = 24print(age)print(type(age))
+
+Output:
+24
+<class 'int'>
+
+Integer operations
+Python supports mathematical operations on integers.
+a = 20b = 10print(a + b)  # Additionprint(a - b)  # Subtractionprint(a * b)  # Multiplicationprint(a / b)  # Divisionprint(a // b) # Floor divisionprint(a % b)  # Modulusprint(a ** b) # Power
+
+Output:
+30
+10
+200
+2.0
+2
+0
+10240000000000
+
+Important built-in functions for integers
+Function	Purpose	                Example
+int()	    Converts to integer	    "int(""25"")"
+abs()	    Absolute value	        abs(-25)
+pow()	    Power calculation	    pow(2, 3)
+round()	    Rounds a number	        round(25.6)
+divmod()	Quotient and remainder	divmod(10, 3)
+max()	    Largest value	        max(10, 20, 30)
+min()	    Smallest value	        min(10, 20, 30)
+sum()	    Adds values	            sum([10, 20, 30])
+Important distinction: Integers do not have many dedicated instance methods. Most numeric operations use operators and built-in functions.
+Practical example: Employee salary
+basic_salary = 25000bonus = 5000deduction = 2000total_salary = basic_salary + bonus - deductionprint("Final Salary:", total_salary)
+
+Output:
+Final Salary: 28000
+
+2. Float (float)
+Concept
+A float represents a number containing a decimal point.
+
+Examples:
+height = 185.5weight = 97.5price = 250.75percentage = 85.6print(type(height))
+
+Output:
+<class 'float'>
+
+Float operations
+a = 10.5b = 2.5print(a + b)print(a - b)print(a * b)print(a / b)
+
+Output:
+13.0
+8.0
+26.25
+4.2
+
+
+Important float methods
+Unlike integers, floats have a few dedicated methods.
+Method	            Purpose
+.is_integer()	    Checks whether the float has a whole-number value
+.as_integer_ratio()	Returns numerator and denominator
+.hex()	            Returns hexadecimal representation
+.is_integer()	    Returns True or False
+Example:
+price = 250.0print(price.is_integer())print(price.as_integer_ratio())print(price.hex())
+
+Output:
+True
+(250, 1)
+0x1.f400000000000p+7
+
+Practical example: Product price
+price = 499.99quantity = 3total = price * quantityprint("Total Price:", total)
+
+Output:
+Total Price: 1499.97
+
+3. Complex (complex)
+Concept
+Complex numbers contain two parts:
+- Real part
+- Imaginary part
+Python uses j to represent the imaginary part.
+
+Example:
+number = 3 + 5jprint(number)print(type(number))
+
+Output:
+(3+5j)
+<class 'complex'>
+
+Accessing real and imaginary parts
+number = 3 + 5jprint(number.real)print(number.imag)
+
+Output:
+3.0
+5.0
+
+Important complex methods
+Method	        Purpose
+.conjugate()	Returns complex conjugate
+.real	        Gets real component
+.imag	        Gets imaginary component
+Example:
+number = 3 + 5jprint(number.conjugate())
+
+Output:
+(3-5j)
+
+Practical example: Complex addition
+a = 3 + 5jb = 2 + 4jresult = a + bprint(result)
+
+Output:
+(5+9j)
