@@ -1,6 +1,4 @@
 
-# HRMS PROJECT - EMPLOYEE MANAGEMENT USING LIST
-
 # Creating a list to store employee names
 employees = ["Manooj", "Arun", "Kumar", "Rahul"]
 

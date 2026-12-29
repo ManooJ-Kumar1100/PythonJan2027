@@ -1,0 +1,18 @@
+Iterator
+Iterable
+Yield
+List Comprehension
+Generator Expressions
+
+Doubts:
+
+Where Obj is created in python?
+obj memory allocation
+Yield vs return
+where to use List Comprehension vs Generator Expressions
+where to use Iterator vs Iterable
+StopIteration is runtime error or compile time error?
+
+Real Time Examples:
+###################
+
